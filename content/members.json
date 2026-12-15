@@ -1,5 +1,16 @@
 [
   {
+    "name": "Finley Payne",
+    "role": "Undergraduate researcher",
+    "major": " Biology and Chemistry Double Major ",
+    "graduation": "2028",
+    "bio": "Fin’s research interests center on the pathology of different diseases, and she hopes to pursue a career as a pathologist. She is also pursuing an Art minor on the metalworking track. Outside of academics, Fin enjoys caving, attending various types of conventions, and caring for her reptiles and invertebrates.",
+    "photo": "/assets/Payne Finley.jpg",
+    "linkedin": " https://www.linkedin.com/in/finleypayne",
+    "email": "paynefe@dukes.jmu.edu",
+    "show_email": true
+  },
+  {
     "name": "Samira Farooque",
     "role": "Undergraduate researcher",
     "major": "Biology · Pre-dental",
